@@ -124,7 +124,7 @@ B=비
 R 返還（Aのみ）=R 반환(A만 해당)
 R(a,b,n)\=(a,b,max(0,n−1)) R(''2)\='2 R('2)\=2 R(2)\=2 R(X÷0)\=X=R(a,b,n)\=(a,b,max(0,n−1)) R(''2)\='2 R('2)\=2 R(2)\=2 R(Xnn0)\=X
 Rは1階下げます。=R은 1층 내립니다.
-TOREKI MATHEMATICS=토레키 수학
+TOREKI MATHEMATICS=토우레키 수학
 T≠0、m≥n： X÷Y\=((ac+bd)/T,(bc−ad)/T,m−n) T≠0、m<n：X÷Y\=0 T\=0：X÷ηₙ\=(a,b,m+n+1)=T≠0、m≥n： X¶Y\=((ac+bd)/T,(bc−ad)/T,m−n) T≠0、m<n：X¶Y\=0 T\=0：X¼etaₙ\=(a,b,m+n+1)
 World Portal=월드포털
 X\=(a,b,m)、Y\=(c,d,n)、襷 T\=c²+d² とします。=X\=(a,b,m), Y\=(c,d,n), 칼라 T\=c²+d² 로 합니다.
